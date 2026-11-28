@@ -1,233 +1,283 @@
 # Groups 1 — Emotion & Temperament
-<!-- ## Mxx mountain · ### <n>S synonyms page / <n>A antonym page (pairs share n) · - word / word | नेपाली | context -->
+<!-- ## Mxx mountain · ### <n>S synonyms / <n>A antonyms (pairs share n) · > page note · - word / word | नेपाली | nuance — examples -->
 
 ## M01 Calm ↔ Provoke
 ### 1S Calm someone down (v)
-- appease / placate / mollify / pacify | रिस शान्त पार्नु | angry crowd; upset customer
-- conciliate / propitiate | मनाएर मेल/कृपा पाउनु | rival factions; angry gods
+> Used when someone (or a group, a god, a ruler) is angry or upset and you act to make them calm or friendly again.
+- appease / placate / mollify / pacify | रिस शान्त पार्नु | soothing anger, often by giving something; appease can mean giving in to demands — placate an upset customer; appease a dictator
+- conciliate / propitiate | मनाएर मेल/कृपा पाउनु | winning back goodwill; propitiate = please a more powerful being — conciliate rival factions; propitiate angry gods
 ### 1A Provoke, irritate (v)
-- provoke / incite / foment / instigate / goad | उक्साउनु / भड्काउनु | riot; violence; rebellion
-- exasperate / vex / pique | झर्को लगाउनु / रिस उठाउनु | delays; rude remarks
-- rankle | मनमा बिझिरहनु | an old insult
+> Used when someone deliberately or accidentally stirs up anger, conflict or annoyance.
+- provoke / incite / foment / instigate / goad | उक्साउनु / भड्काउनु | stirring others to act or fight; foment/incite = trouble on a large scale — incite a riot; foment rebellion
+- exasperate / vex / pique | झर्को लगाउनु / रिस उठाउनु | annoying a person; pique also = arouse (curiosity) — delays exasperate travelers; pique interest
+- rankle | मनमा बिझिरहनु | a past hurt that keeps irritating — the insult still rankles
 ### 2S Lessen pain or worry (v)
-- assuage / allay | (डर/पीडा) शान्त पार्नु | fears; guilt; grief
-- alleviate / mitigate / palliate | (पीडा/असर) घटाउनु | pain; risks; poverty
-- abate | आफैँ घट्नु / मत्थर हुनु | storm; anger
+> Used for making something bad (pain, fear, damage, a storm) less severe.
+- assuage / allay | (डर/पीडा) शान्त पार्नु | easing feelings; allay is mostly for fears and suspicions — allay fears; assuage guilt
+- alleviate / mitigate / palliate | (पीडा/असर) घटाउनु | reducing harm or suffering; palliate = treat symptoms only / excuse — mitigate risks; alleviate poverty
+- abate | आफैँ घट्नु / मत्थर हुनु | something dying down by itself — the storm abated
 ### 2A Make worse (v)
-- exacerbate / aggravate / compound | झन् बिगार्नु | crisis; injury; error
-- inflame | (भावना) झन् भड्काउनु | tensions; passions
+> Used when an already bad situation becomes more severe.
+- exacerbate / aggravate / compound | झन् बिगार्नु | making a problem worse; compound = add to it — exacerbate a crisis; compound an error
+- inflame | (भावना) झन् भड्काउनु | heating up emotions or tensions — inflame public anger
 
 ## M02 Joy ↔ Gloom
 ### 1S Cheerful, hopeful (adj)
-- exuberant / ebullient / effervescent | उल्लासले भरिएको | mood; host; celebration
-- buoyant | प्रफुल्ल / उत्साही | spirits; markets
-- sanguine | आशावादी | about the future
-- blithe | बेफिक्री खुसी (कहिलेकाहीँ लापरवाह) | spirit; disregard
+> Used to describe people or moods that are lively, happy or optimistic.
+- exuberant / ebullient / effervescent | उल्लासले भरिएको | overflowing, bubbly energy — an ebullient host; exuberant celebration
+- buoyant | प्रफुल्ल / उत्साही | staying cheerful or rising; also used for markets — buoyant spirits; buoyant economy
+- sanguine | आशावादी | calmly optimistic about the future — sanguine about our chances
+- blithe | बेफिक्री खुसी (कहिलेकाहीँ लापरवाह) | carefree, sometimes careless of problems — blithe disregard for the rules
 ### 1A Sad, gloomy (adj)
-- despondent / dejected / disconsolate | निराश / हतास | after failure
-- forlorn | एक्लो र दुःखी | figure; hope
-- morose / sullen / dour | उदास र रुखो | silence; expression
-- melancholy / lugubrious | शोकाकुल / विषादपूर्ण | music; tone
+> Used to describe people, moods or tones that are low, hopeless or grim.
+- despondent / dejected / disconsolate | निराश / हतास | losing hope after a setback — despondent after the defeat
+- forlorn | एक्लो र दुःखी | sad and abandoned-looking; forlorn hope = unlikely — a forlorn figure
+- morose / sullen / dour | उदास र रुखो | gloomy AND unfriendly/sulky — a sullen teenager; dour expression
+- melancholy / lugubrious | शोकाकुल / विषादपूर्ण | deep sadness; lugubrious = exaggeratedly mournful — melancholy music; lugubrious tone
 
 ## M03 Enthusiasm ↔ Apathy
 ### 1S Enthusiastic (adj)
-- zealous / ardent / fervent | जोसिलो / उत्कट | supporter; belief
-- avid | अति रुचि भएको | reader; collector
-- effusive | भावना उमेरेर पोख्ने | praise; thanks
-- vehement | प्रचण्ड / जोडदार | denial; opposition
+> Used for strong positive feeling toward a cause, belief, hobby or person.
+- zealous / ardent / fervent | जोसिलो / उत्कट | devotion to a cause or belief — zealous reformer; ardent supporter; fervent prayer
+- avid | अति रुचि भएको | eager about a hobby or interest — avid reader; avid collector
+- effusive | भावना उमेरेर पोख्ने | expressing feelings too freely — effusive praise; effusive thanks
+- vehement | प्रचण्ड / जोडदार | forceful, often against something — vehement denial; vehement opposition
 ### 1A Indifferent (adj)
-- apathetic / indifferent | उदासीन | voters; attitude
-- nonchalant / insouciant | बेपरवाह / निश्चिन्त | shrug; manner
-- blasé | (धेरै देखेर) नछक्ने | traveler
-- tepid | मन्द / सुस्त | applause; response
+> Used when someone shows no interest, concern or excitement.
+- apathetic / indifferent | उदासीन | not caring at all — apathetic voters; indifferent to suffering
+- nonchalant / insouciant | बेपरवाह / निश्चिन्त | casually calm, as if nothing matters — a nonchalant shrug
+- blasé | (धेरै देखेर) नछक्ने | unimpressed because you've seen it all — blasé about luxury
+- tepid | मन्द / सुस्त | only half-hearted (lukewarm) — tepid applause
 ### 2S Lacking energy (adj)
-- lethargic / listless / languid | सुस्त / जोसहीन / शिथिल | after lunch; pace
-- torpid | निष्क्रिय / निदाएको | economy; reptile
-- enervated | शक्तिहीन (थकाइले) | by heat
+> Used for people, bodies or economies that are slow, tired or inactive.
+- lethargic / listless / languid | सुस्त / जोसहीन / शिथिल | tired, lacking drive; languid can be relaxed/graceful — lethargic after lunch; languid pace
+- torpid | निष्क्रिय / निदाएको | sluggish like hibernation — a torpid economy
+- enervated | शक्तिहीन (थकाइले) | drained of strength (NOT energized) — enervated by the heat
 
 ## M04 Composure ↔ Volatility
 ### 1S Calm, unruffled (adj)
-- imperturbable / unflappable | नआत्तिने | pilot; manager
-- placid / equable | शान्त स्वभावको | temperament; lake
-- impassive / stolid | भावशून्य | face; expression
-- phlegmatic | शान्त र सुस्त | temperament
-- stoic | दुःख चुपचाप सहने | in grief
+> Used for people who stay calm or show little emotion.
+- imperturbable / unflappable | नआत्तिने | can't be upset even in a crisis — an unflappable pilot
+- placid / equable | शान्त स्वभावको | naturally even-tempered — placid temperament; equable climate
+- impassive / stolid | भावशून्य | showing no emotion on the face; stolid = dull, unexcitable — impassive face
+- phlegmatic | शान्त र सुस्त | slow to get excited — a phlegmatic temperament
+- stoic | दुःख चुपचाप सहने | enduring pain without complaint — stoic in grief
 ### 1A Volatile, agitated (adj)
-- volatile / mercurial / temperamental | मुड छिट्टै बदलिने | boss; temper
-- tempestuous | तूफानी | relationship
-- frenetic | उन्मत्त गतिको | pace
-- overwrought | अति उत्तेजित | parent; prose
+> Used for people or situations whose mood changes suddenly or is out of control.
+- volatile / mercurial / temperamental | मुड छिट्टै बदलिने | unpredictable moods — mercurial boss; volatile temper
+- tempestuous | तूफानी | stormy, full of strong emotion — tempestuous relationship
+- frenetic | उन्मत्त गतिको | wild, frantic activity — frenetic pace
+- overwrought | अति उत्तेजित | too nervous/emotional; overdone (style) — overwrought parent; overwrought prose
 
 ## M05 Friendly ↔ Grumpy
 ### 1S Friendly, sociable (adj)
-- amiable / affable / genial | मिलनसार / हँसमुख | host; manner
-- amicable | मैत्रीपूर्ण (सम्बन्ध/सम्झौता) | divorce; settlement
-- gregarious / convivial | समूह/रमाइलो मन पराउने | person; dinner
+> Used for pleasant, easy-going people and friendly relations.
+- amiable / affable / genial | मिलनसार / हँसमुख | pleasant and easy to talk to — an affable host
+- amicable | मैत्रीपूर्ण (सम्बन्ध/सम्झौता) | friendly relations between parties — amicable divorce
+- gregarious / convivial | समूह/रमाइलो मन पराउने | loving company; convivial = festive, lively — gregarious person; convivial dinner
 ### 1A Irritable, grumpy (adj)
-- irascible / testy | झट्टै रिसाउने | old man; reply
-- cantankerous / curmudgeonly | झगडालु खिस्रिक्क स्वभाव | neighbor
-- querulous / petulant | गुनासो गर्ने / बालबुद्धिले रिसाउने | voice; child
+> Used for people who are easily annoyed or bad-tempered.
+- irascible / testy | झट्टै रिसाउने | quick to anger — an irascible old man; testy reply
+- cantankerous / curmudgeonly | झगडालु खिस्रिक्क स्वभाव | grumpy and argumentative (often old) — cantankerous neighbor
+- querulous / petulant | गुनासो गर्ने / बालबुद्धिले रिसाउने | whining (querulous) or childishly sulky (petulant) — querulous voice; petulant child
 
 ## M06 Generous ↔ Greedy
 ### 1S Generous (adj)
-- munificent / lavish | खुला हातले दिने | donor; gifts
-- magnanimous | उदार हृदयी (क्षमाशील) | in victory
-- benevolent / beneficent | परोपकारी / भलाइ गर्ने | ruler; patron
-- altruistic / philanthropic | निःस्वार्थ / दानशील | motive; foundation
+> Used for people who give money, help or forgiveness freely.
+- munificent / lavish | खुला हातले दिने | giving large amounts — munificent donor; lavish gifts
+- magnanimous | उदार हृदयी (क्षमाशील) | generous in spirit, esp. toward rivals — magnanimous in victory
+- benevolent / beneficent | परोपकारी / भलाइ गर्ने | wishing (benevolent) or doing (beneficent) good — benevolent ruler
+- altruistic / philanthropic | निःस्वार्थ / दानशील | selfless; philanthropic = charity work — altruistic motive; philanthropic foundation
 ### 1A Stingy, greedy (adj)
-- parsimonious / miserly / niggardly / penurious | कन्जुस | landlord; tip
-- avaricious / rapacious | धनलोभी / लुटेरो | merchant; empire
-- covetous | अर्काको चीज चाहने | glance
-- acquisitive | सम्पत्ति थुपार्न आतुर | society
+> Used for people who hate to spend or always want more.
+- parsimonious / miserly / niggardly / penurious | कन्जुस | extremely unwilling to spend — a parsimonious landlord
+- avaricious / rapacious | धनलोभी / लुटेरो | greedy for wealth; rapacious = grabbing by force — avaricious merchant; rapacious empire
+- covetous | अर्काको चीज चाहने | wanting what others own — covetous glance
+- acquisitive | सम्पत्ति थुपार्न आतुर | eager to acquire possessions — acquisitive society
 ### 2S Thrifty (adj)
-- frugal / provident | मितव्ययी / भविष्यका लागि बचत गर्ने | lifestyle; planning
+> Used positively for careful, sensible use of money.
+- frugal / provident | मितव्ययी / भविष्यका लागि बचत गर्ने | spending little; provident = saving for the future — frugal lifestyle
 ### 2A Wasteful (adj, v)
-- prodigal / profligate / spendthrift / extravagant | फजुलखर्ची | son; government; lifestyle
-- squander / dissipate / fritter | खेर फाल्नु (v) | fortune; energy; away time
+> Used for spending money, time or resources carelessly.
+- prodigal / profligate / spendthrift / extravagant | फजुलखर्ची | reckless spending; profligate also = immoral — prodigal son; profligate government
+- squander / dissipate / fritter | खेर फाल्नु (v) | wasting; fritter = little by little — squander a fortune; fritter away time
 
 ## M07 Kind ↔ Cruel
 ### 1S Kind, lenient (adj)
-- humane | मानवीय / दयालु | treatment
-- solicitous | ख्याल राख्ने / चिन्ता गर्ने | host; inquiry
-- lenient / clement | नरम / दयालु (सजायमा) | judge; sentence
-- forbearing | सहनशील | friend
+> Used for people or treatment that is caring, gentle or merciful.
+- humane | मानवीय / दयालु | treating people/animals kindly — humane treatment
+- solicitous | ख्याल राख्ने / चिन्ता गर्ने | anxiously attentive to others' needs — solicitous host
+- lenient / clement | नरम / दयालु (सजायमा) | mild in punishment; clement weather = mild — lenient judge
+- forbearing | सहनशील | patient, holding back anger — forbearing friend
 ### 1A Cruel, harsh (adj)
-- callous / ruthless / pitiless | निर्मम / संवेदनाहीन | dictator; remark
-- draconian / punitive | अति कठोर / दण्डात्मक | laws; tax
-- stringent / exacting | कडा (मापदण्ड) | standards; teacher
+> Used for people, laws or standards that show no mercy.
+- callous / ruthless / pitiless | निर्मम / संवेदनाहीन | not caring about others' pain — callous remark; ruthless dictator
+- draconian / punitive | अति कठोर / दण्डात्मक | very severe punishment/rules — draconian laws; punitive tax
+- stringent / exacting | कडा (मापदण्ड) | strict, demanding high standards (not cruel) — stringent rules; exacting teacher
 
 ## M08 Peace ↔ Hostility
 ### 1S Peace-loving (adj)
-- pacific / conciliatory | शान्तिप्रिय / मेलमिलापी | nation; tone
+> Used for people, nations or tones that seek peace.
+- pacific / conciliatory | शान्तिप्रिय / मेलमिलापी | wanting peace; conciliatory = trying to make peace — pacific nation; conciliatory tone
 ### 1A Hostile (adj)
-- belligerent / bellicose / pugnacious | लडाकु / झगडालु | nation; rhetoric
-- truculent | आक्रामक र अटेरी | mood
-- malevolent / malicious | द्वेषपूर्ण / अनिष्ट चाहने | gossip; spirit
-- vindictive / rancorous | बदला लिने / तीतो वैरभावको | ex-partner; feud
+> Used for people or nations that want to fight or harm.
+- belligerent / bellicose / pugnacious | लडाकु / झगडालु | eager to fight; bellicose for nations/rhetoric — belligerent nation
+- truculent | आक्रामक र अटेरी | aggressively defiant — truculent mood
+- malevolent / malicious | द्वेषपूर्ण / अनिष्ट चाहने | wishing or doing harm — malicious gossip
+- vindictive / rancorous | बदला लिने / तीतो वैरभावको | seeking revenge / full of bitterness — vindictive ex-partner
 ### 2S Goodwill (n)
-- amity / comity | मित्रता / आपसी सम्मान | between nations
-- camaraderie | भाइचारा | among soldiers
-- rapport | आत्मीय सम्बन्ध | with clients
+> Used for friendly feelings between people, groups or nations.
+- amity / comity | मित्रता / आपसी सम्मान | friendship; comity = mutual courtesy between nations — amity between nations
+- camaraderie | भाइचारा | trust among people in a shared situation — camaraderie among soldiers
+- rapport | आत्मीय सम्बन्ध | easy understanding between two people — rapport with clients
 ### 2A Hatred (n)
-- animosity / enmity / antipathy | शत्रुता / वैरभाव | between rivals
-- rancor / acrimony | कटुता | debate; divorce
+> Used for lasting bad feeling between people or groups.
+- animosity / enmity / antipathy | शत्रुता / वैरभाव | hostility; antipathy = deep dislike — enmity between rivals
+- rancor / acrimony | कटुता | bitterness; acrimony shows in harsh words — acrimonious divorce; political rancor
 
 ## M09 Fear ↔ Courage
 ### 1S Brave (adj)
-- intrepid / dauntless / valiant / doughty | निडर / वीर | explorer; soldier
-- audacious / plucky | दुस्साहसी / हिम्मतिलो | plan; underdog
+> Used for people who face danger without fear.
+- intrepid / dauntless / valiant / doughty | निडर / वीर | fearless, heroic — intrepid explorer; valiant soldier
+- audacious / plucky | दुस्साहसी / हिम्मतिलो | daring; plucky = small but brave — audacious plan; plucky underdog
 ### 1A Fearful, cowardly (adj)
-- timorous / diffident | डरपोक / आत्मविश्वासहीन | voice; speaker
-- craven / pusillanimous | कायर | surrender; leadership
-- cowed | डराएर दबिएको | population
+> Used for people who are timid, lack confidence or avoid danger.
+- timorous / diffident | डरपोक / आत्मविश्वासहीन | timid; diffident = shy, unsure of oneself — diffident speaker
+- craven / pusillanimous | कायर | contemptibly cowardly — craven surrender
+- cowed | डराएर दबिएको | frightened into obeying — a cowed population
 ### 2S Calm confidence (n)
-- aplomb / poise / sangfroid | आत्मविश्वासपूर्ण शान्ति | handled with aplomb
-- equanimity | मानसिक सन्तुलन | accepted with equanimity
+> Used for staying composed under pressure.
+- aplomb / poise / sangfroid | आत्मविश्वासपूर्ण शान्ति | coolness in difficult situations — handled it with aplomb
+- equanimity | मानसिक सन्तुलन | inner balance, esp. in trouble — accepted the loss with equanimity
 ### 2A Fear, worry (n)
-- trepidation / apprehension | डर र आशंका | about the exam
-- foreboding / misgiving | अनिष्टको आशंका / शंका | sense of; about the plan
+> Used for anxious feelings about what might happen.
+- trepidation / apprehension | डर र आशंका | nervous fear before something — trepidation before the exam
+- foreboding / misgiving | अनिष्टको आशंका / शंका | sense that something bad will happen / doubts — misgivings about the plan
 
 ## M10 Pride ↔ Humility
 ### 1S Arrogant (adj)
-- haughty / supercilious / condescending | घमण्डी / हेपाहा | aristocrat; tone
-- disdainful / contemptuous | तिरस्कारपूर्ण | glance; laugh
-- imperious / overbearing / peremptory | हुकुम चलाउने | manner; boss; order
-- conceited / vainglorious / egotistical | आत्मप्रशंसक / अहंकारी | actor; boast
-- pompous | आडम्बरी गम्भीर | official
+> Used for people who think they are better than others.
+- haughty / supercilious / condescending | घमण्डी / हेपाहा | looking down on others — supercilious smile
+- disdainful / contemptuous | तिरस्कारपूर्ण | showing scorn — disdainful glance
+- imperious / overbearing / peremptory | हुकुम चलाउने | bossy, giving orders; peremptory = allowing no argument — imperious manner
+- conceited / vainglorious / egotistical | आत्मप्रशंसक / अहंकारी | too proud of oneself — vainglorious boast
+- pompous | आडम्बरी गम्भीर | self-important and solemn — pompous official
 ### 1A Humble, respectful (adj)
-- unassuming / unpretentious / self-effacing | नम्र / देखावा नगर्ने | hero; café; humor
-- deferential / reverent | आदरपूर्ण / श्रद्धापूर्ण | to elders; silence
+> Used for people who don't show off and respect others.
+- unassuming / unpretentious / self-effacing | नम्र / देखावा नगर्ने | modest, not drawing attention — self-effacing humor
+- deferential / reverent | आदरपूर्ण / श्रद्धापूर्ण | showing respect; reverent = deep, near-religious — deferential to elders
 ### 2S Showy (adj)
-- ostentatious / pretentious | देखावटी / ठूलो देखाउने | mansion; prose
-- gaudy / garish | झिलिमिली / चर्को (अरुचिकर) | jewelry; colors
-- meretricious | बाहिरी चमक मात्र | glamour
+> Used for things or people meant to impress, often in poor taste.
+- ostentatious / pretentious | देखावटी / ठूलो देखाउने | showing off wealth (ostentatious) or importance (pretentious) — ostentatious mansion
+- gaudy / garish | झिलिमिली / चर्को (अरुचिकर) | tastelessly bright — garish colors
+- meretricious | बाहिरी चमक मात्र | attractive on the surface but worthless — meretricious glamour
 ### 2A Plain, bare (adj)
-- austere / spartan / stark | सादा / न्यूनतम सुविधा | room; quarters; landscape
+> Used for simple, undecorated things or lifestyles.
+- austere / spartan / stark | सादा / न्यूनतम सुविधा | very plain; stark = bare, harsh — austere room; spartan quarters
 ### 3S Arrogance, nerve (n)
-- hubris / conceit | (घातक) अहंकार | led to his downfall
-- temerity / effrontery / audacity / gall | ढिटाइ / निर्लज्जता | had the temerity to ask
+> Used for excessive pride or shameless boldness.
+- hubris / conceit | (घातक) अहंकार | hubris = pride that leads to downfall — hubris led to his fall
+- temerity / effrontery / audacity / gall | ढिटाइ / निर्लज्जता | shameless nerve to do something rude — had the temerity to ask
 
 ## M11 Servile ↔ Defiant
 ### 1S Servile, obedient (adj)
-- obsequious / sycophantic / fawning / servile | चाकडीबाज / दासवत् | waiter; aides
-- unctuous | चिप्लो मीठो (बनावटी) | salesman
-- subservient | अधीन / दबिएको | role
-- docile / tractable / pliant | सजिलै मान्ने / आज्ञाकारी | animal; child
+> Used for people who obey or flatter too much.
+- obsequious / sycophantic / fawning / servile | चाकडीबाज / दासवत् | over-eager to please powerful people — obsequious waiter
+- unctuous | चिप्लो मीठो (बनावटी) | oily, insincere charm — unctuous salesman
+- subservient | अधीन / दबिएको | placed under others — subservient role
+- docile / tractable / pliant | सजिलै मान्ने / आज्ञाकारी | easily controlled — docile animal; tractable child
 ### 1A Defiant, unruly (adj)
-- insubordinate / recalcitrant / refractory / contumacious | आज्ञा नमान्ने / अटेरी | soldier; student
-- unruly / fractious / obstreperous | उच्छृङ्खल / हल्ला गर्ने | crowd; child
-- intractable | असमाधेय / अटेरी | problem
-- restive | छटपटिएको / नियन्त्रण नमान्ने | population
+> Used for people or groups who refuse to obey or be controlled.
+- insubordinate / recalcitrant / refractory / contumacious | आज्ञा नमान्ने / अटेरी | resisting authority; contumacious = defying a court — recalcitrant student
+- unruly / fractious / obstreperous | उच्छृङ्खल / हल्ला गर्ने | disorderly, noisy — unruly crowd
+- intractable | असमाधेय / अटेरी | hard to control or solve — intractable problem
+- restive | छटपटिएको / नियन्त्रण नमान्ने | impatient under control — restive population
 
 ## M12 Stubborn ↔ Yielding
 ### 1S Stubborn (adj)
-- obstinate / obdurate / intransigent / adamant | जिद्दी / अडिग | refusal; negotiator
-- pertinacious | हठपूर्वक लागिरहने | questioner
-- implacable | मनाउन नसकिने | enemy
+> Used for people who refuse to change their mind or forgive.
+- obstinate / obdurate / intransigent / adamant | जिद्दी / अडिग | refusing to change; intransigent in negotiations — adamant denial
+- pertinacious | हठपूर्वक लागिरहने | stubbornly persistent — pertinacious questioner
+- implacable | मनाउन नसकिने | cannot be calmed or satisfied — implacable enemy
 ### 1A Flexible, agreeable (adj)
-- malleable / pliable | लचिलो / ढाल्न सकिने | metal; mind
-- amenable / receptive | मान्न/सुन्न तयार | to suggestion; to ideas
-- accommodating / complaisant | मिलाउने / खुसी पार्न मान्ने | host; husband
+> Used for people or things that adapt or accept easily.
+- malleable / pliable | लचिलो / ढाल्न सकिने | easily shaped (material or mind) — malleable metal
+- amenable / receptive | मान्न/सुन्न तयार | open to suggestions — amenable to compromise
+- accommodating / complaisant | मिलाउने / खुसी पार्न मान्ने | willing to help or please — accommodating host
 ### 2S Give in (v)
-- acquiesce / accede | (अनिच्छाले) मान्नु | to demands; to a request
-- capitulate / succumb | हार मान्नु / आत्मसमर्पण गर्नु | to pressure; to illness
-- relent | नरम हुनु | after pleading
-- cede / concede | सुम्पनु / स्वीकार्नु (हार/तर्क) | territory; defeat
+> Used when someone stops resisting and accepts.
+- acquiesce / accede | (अनिच्छाले) मान्नु | agree (reluctantly); accede also = take office — acquiesce to demands
+- capitulate / succumb | हार मान्नु / आत्मसमर्पण गर्नु | surrender; succumb also to illness/temptation — capitulate to pressure
+- relent | नरम हुनु | soften after refusing — finally relented
+- cede / concede | सुम्पनु / स्वीकार्नु (हार/तर्क) | give up land/power (cede) or admit (concede) — cede territory; concede defeat
 
 ## M13 Diligent ↔ Lazy
 ### 1S Hardworking, persistent (adj)
-- diligent / assiduous / sedulous / industrious | लगनशील / मिहिनेती | student; research
-- conscientious | कर्तव्यनिष्ठ | employee
-- indefatigable / unflagging / unremitting | नथाक्ने / नरोकिने | campaigner; energy
-- dogged / tenacious | हार नमान्ने / दृढ | pursuit; grip
-- resolute / steadfast / staunch / stalwart | दृढ / अटल / भरपर्दो | leader; ally
+> Used for people who work hard and don't give up.
+- diligent / assiduous / sedulous / industrious | लगनशील / मिहिनेती | careful, steady effort — assiduous research
+- conscientious | कर्तव्यनिष्ठ | doing work carefully from a sense of duty — conscientious employee
+- indefatigable / unflagging / unremitting | नथाक्ने / नरोकिने | never tiring or stopping — indefatigable campaigner
+- dogged / tenacious | हार नमान्ने / दृढ | persistent despite difficulty — dogged pursuit
+- resolute / steadfast / staunch / stalwart | दृढ / अटल / भरपर्दो | firmly determined or loyal — staunch ally
 ### 1A Lazy, slow (adj)
-- indolent / slothful / shiftless | अल्छी | student; youth
-- dilatory / laggard | ढिलासुस्ती गर्ने / पछि पर्ने | tactics; country
-- remiss | कर्तव्यमा चुकेको | in duties
+> Used for people who avoid work or delay it.
+- indolent / slothful / shiftless | अल्छी | habitually lazy — indolent student
+- dilatory / laggard | ढिलासुस्ती गर्ने / पछि पर्ने | slow, causing delay — dilatory tactics
+- remiss | कर्तव्यमा चुकेको | negligent in duty — remiss in his duties
 
 ## M14 Careful ↔ Careless
 ### 1S Careful, thorough (adj)
-- meticulous / painstaking | अति सूक्ष्म / श्रमसाध्य | records; research
-- scrupulous / punctilious | अति इमानदार / नियममा कडा | accounting; host
-- rigorous | कडा र विस्तृत | testing
-- fastidious / persnickety | अति मसिनो / मीनमेख गर्ने | dresser; editor
+> Used for great attention to detail or correctness.
+- meticulous / painstaking | अति सूक्ष्म / श्रमसाध्य | careful about every detail — meticulous records
+- scrupulous / punctilious | अति इमानदार / नियममा कडा | careful about rules or honesty — scrupulous accounting
+- rigorous | कडा र विस्तृत | strict and thorough — rigorous testing
+- fastidious / persnickety | अति मसिनो / मीनमेख गर्ने | hard to please, fussy — fastidious dresser
 ### 1A Careless (adj)
-- negligent / lax | लापरवाह / खुकुलो | doctor; security
-- slipshod / slapdash | भद्रगोल / हतारमा बिगारेको | work; repairs
-- perfunctory / cursory | औपचारिकता मात्र / सरसर्ती | inspection; glance
+> Used for work or behavior done without proper care.
+- negligent / lax | लापरवाह / खुकुलो | failing to take proper care — lax security
+- slipshod / slapdash | भद्रगोल / हतारमा बिगारेको | sloppy, hasty work — slipshod research
+- perfunctory / cursory | औपचारिकता मात्र / सरसर्ती | done quickly without real interest — cursory glance
 ### 2S Cautious (adj)
-- circumspect / prudent | विवेकपूर्वक सावधान | official; investment
-- wary / chary | होसियार / शंकालु | of strangers
-- vigilant | सतर्क | guard
+> Used for people who avoid risk.
+- circumspect / prudent | विवेकपूर्वक सावधान | careful and wise before acting — prudent investment
+- wary / chary | होसियार / शंकालु | watchful of danger — wary of strangers
+- vigilant | सतर्क | always alert — vigilant guard
 ### 2A Rash (adj)
-- rash / impetuous / foolhardy | हतारमा नसोची / आवेगी | decision; attempt
-- heedless | चेतावनी नमान्ने | of danger
+> Used for acting without thinking.
+- rash / impetuous / foolhardy | हतारमा नसोची / आवेगी | acting hastily; foolhardy = reckless bravery — impetuous decision
+- heedless | चेतावनी नमान्ने | ignoring warnings — heedless of danger
 
 ## M15 Satisfied ↔ Discontented
 ### 1S Self-satisfied (adj)
-- complacent / smug | आत्मसन्तुष्ट (बेपरवाह) | about security; grin
+> Used for people too pleased with themselves to see problems.
+- complacent / smug | आत्मसन्तुष्ट (बेपरवाह) | complacent = careless about danger; smug = showing self-satisfaction — complacent about security; smug grin
 ### 1A Discontented (adj)
-- disgruntled / discontented | असन्तुष्ट | employees
-- malcontent | असन्तुष्ट (गुनासो गर्ने) | faction
+> Used for people unhappy with their situation.
+- disgruntled / discontented | असन्तुष्ट | dissatisfied; disgruntled = angry and sulky — disgruntled employees
+- malcontent | असन्तुष्ट (गुनासो गर्ने) | chronically complaining, rebellious — malcontent faction
 ### 2S Boredom, weariness (n)
-- ennui / lassitude / torpor | बोरियत / शिथिलता / जडता | of modern life; heat
-- malaise | असहजता / अस्वस्थता | social malaise
+> Used for dull, tired or uneasy states of mind.
+- ennui / lassitude / torpor | बोरियत / शिथिलता / जडता | boredom (ennui), tiredness (lassitude), inactivity (torpor) — the ennui of modern life
+- malaise | असहजता / अस्वस्थता | vague unease, often social/economic — social malaise
 ### 3S Sentimental, longing (adj)
-- maudlin / mawkish | अति भावुक | song; film
-- saccharine / cloying | अति मीठो (कृत्रिम) / वाक्क लाग्ने | ending; praise
-- wistful / nostalgic | आशा-उदासीको / विगत सम्झने | smile; mood
+> Used for emotional, sometimes overdone, feelings.
+- maudlin / mawkish | अति भावुक | tearfully over-sentimental — maudlin song
+- saccharine / cloying | अति मीठो (कृत्रिम) / वाक्क लाग्ने | sickeningly sweet — saccharine ending; cloying praise
+- wistful / nostalgic | आशा-उदासीको / विगत सम्झने | gentle longing for what's gone — wistful smile
 
 ## M16 Anger, Grief & Surprise
 ### 1S Angry, resentful (adj, n)
-- irate / livid / incensed | रिसले आगो भएको | customer; with rage
-- indignant | अन्यायमा रिसाएको | protest
-- resentful / aggrieved / embittered | मनमा रिस पालेको / अन्याय परेको महसुस गर्ने | glare; party; veteran
-- begrudge | डाह गर्नु / अनिच्छाले दिनु (v) | his success
-- ire / wrath | क्रोध / प्रकोप (n) | public ire
-- indignation / umbrage | आक्रोश / आहत भावना (n) | took umbrage
+> Used for feelings of anger, especially at unfairness.
+- irate / livid / incensed | रिसले आगो भएको | very angry — irate customer; livid with rage
+- indignant | अन्यायमा रिसाएको | angry at injustice — indignant protest
+- resentful / aggrieved / embittered | मनमा रिस पालेको / अन्याय परेको महसुस गर्ने | lasting anger from unfair treatment — aggrieved party
+- begrudge | डाह गर्नु / अनिच्छाले दिनु (v) | envy or give unwillingly — begrudge his success
+- ire / wrath | क्रोध / प्रकोप (n) | anger; wrath = intense, often divine — drew public ire
+- indignation / umbrage | आक्रोश / आहत भावना (n) | anger at unfairness / feeling offended — took umbrage at the remark
 ### 2S Grief-stricken (adj)
-- bereft / bereaved | (प्रियजन/कुरा) गुमाएको | of hope; family
-- desolate / inconsolable | उजाड-एक्लो / सान्त्वना दिन नसकिने | widow; grief
+> Used after loss or in deep loneliness.
+- bereft / bereaved | (प्रियजन/कुरा) गुमाएको | bereaved = lost a relative; bereft = deprived of something — bereft of hope
+- desolate / inconsolable | उजाड-एक्लो / सान्त्वना दिन नसकिने | lonely and empty / impossible to comfort — inconsolable grief
 ### 3S Astonish (v)
-- astound / stupefy / dumbfound / flabbergast | छक्क/अवाक् पार्नु | the world; the audience
+> Used when something greatly surprises someone.
+- astound / stupefy / dumbfound / flabbergast | छक्क/अवाक् पार्नु | shock into silence — the news dumbfounded us
