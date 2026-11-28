@@ -25,7 +25,8 @@
 ## Study groups (`groups/g1–g7.md`) — used by the app
 - Same 1,505 words regrouped into 57 mountains, 733 meaning lines
 - `### 1S Title` = synonym page, `### 1A Title` = its antonym page (same number = pair)
-- `- word / word | नेपाली | context` = words on one line share (nearly) the same meaning
+- `> note` under each page title = when this whole word family is used
+- `- word / word | नेपाली | nuance — examples` = words on one line share (nearly) the same meaning; the nuance says when to pick them
 
 ## Streamlit app (`app.py`)
 - **Learning:** one page per group (S, then its A page); antonyms listed at the bottom; "Hide meanings" self-test; page saved in the URL
