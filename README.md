@@ -22,10 +22,14 @@
 | 06_gap_fill.md | 260 | M46 Difficult↔Easy · M47 Risk↔Protection · M48 Foresight & Timing · M49 Seeming↔Actual · M50 Contentment↔Discontent · M51 Anger, Grief, Surprise & Nerve · M52 Approval↔Disapproval · M53 Permit↔Forbid · M54 Replace, Avoid & Pause · M55 Spend↔Save, Money · M56 Ideas & Argument · M57 Humor↔Gravity · M58 Learning↔Confusion · M59 People & Roles · M60 Restraint↔Indulgence · M61 Manner of Acting |
 | 07_secondary_meanings.md | 55 | M62 Secondary Meanings (everyday words with a GRE-specific sense; gloss gives that sense) |
 
+## Study groups (`groups/g1–g7.md`) — used by the app
+- Same 1,505 words regrouped into 57 mountains, 733 meaning lines
+- `### 1S Title` = synonym page, `### 1A Title` = its antonym page (same number = pair)
+- `- word / word | नेपाली | context` = words on one line share (nearly) the same meaning
+
 ## Streamlit app (`app.py`)
-- Modes: Flashcards (both directions) · Quiz (Meaning / Word / Synonym / Odd one out) · Browse + search · Progress
-- Sidebar: filter by mountain, "weak words only"; picks favor unseen and missed words
-- Progress saved to `progress.json`
+- **Learning:** one page per group (S, then its A page); antonyms listed at the bottom; "Hide meanings" self-test; page saved in the URL
+- **Quiz:** match 5 words to 5 meanings; Mountain-wise or Random
 - Run on PC: `python -m streamlit run app.py`
 - Open on iPhone (same Wi-Fi): `python -m streamlit run app.py --server.address 0.0.0.0`, then open the "Network URL" it prints (e.g. http://10.x.x.x:8501) in Safari
 - Edit the `.md` files → app picks up changes on restart
