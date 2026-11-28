@@ -2,6 +2,7 @@
 
 ## M57 Secondary Meanings
 ### 1S Verbs (v) — GRE sense
+> Everyday verbs with a less common GRE meaning; learn the sense in brackets, not the usual one.
 - check | रोक्नु / नियन्त्रण गर्नु (restrain) | check inflation; checked his anger
 - qualify | सीमित/शर्त थप्नु (limit a statement) | qualified praise
 - temper | नरम पार्नु (moderate) | temper criticism with praise
@@ -33,6 +34,7 @@
 - relay | अर्कोलाई पठाउनु (pass on) | relay a message
 - fell | ढाल्नु (cut down) | fell trees
 ### 2S Adjectives (adj) — GRE sense
+> Everyday adjectives with a less common GRE meaning; learn the sense in brackets.
 - wanting | अपुग (lacking) | found wanting
 - plastic | लचिलो / आकार दिन मिल्ने (malleable) | plastic mind
 - uniform | एकनासे (consistent) | uniform quality
@@ -47,6 +49,7 @@
 - moving | भावविह्वल पार्ने (emotional) | moving tribute
 - sanguinary | रक्तपातपूर्ण (bloody) | sanguinary battle
 ### 3S Nouns (n) — GRE sense
+> Everyday nouns with a less common GRE meaning; learn the sense in brackets.
 - bent | झुकाव / प्रतिभा (inclination) | artistic bent
 - cast | प्रकार / स्वरूप (type) | cast of mind
 - concert | मिलेर (in concert = together) | acted in concert
