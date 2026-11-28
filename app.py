@@ -24,8 +24,10 @@ def load():
             if m := MOUNT.match(ln):
                 mid, mname = m[1], m[2].strip()
             elif m := GROUP.match(ln):
-                pg = dict(mid=mid, mountain=mname, num=int(m[1]), side=m[2], title=m[3].strip(), lines=[])
+                pg = dict(mid=mid, mountain=mname, num=int(m[1]), side=m[2], title=m[3].strip(), note="", lines=[])
                 pages.append(pg)
+            elif ln.startswith("> ") and pg is not None:
+                pg["note"] = ln[2:].strip()
             elif (m := LINE.match(ln)) and pg is not None:
                 item = dict(id=len(lines), words=[w.strip() for w in m[1].split(" / ")],
                             gloss=m[2].strip(), ctx=m[3].strip(), mid=mid, mountain=mname)
@@ -35,6 +37,13 @@ def load():
     for p in pages:
         p["partner"] = where.get((p["mid"], p["num"], "A" if p["side"] == "S" else "S"))
     return pages, lines
+
+
+def detail(it):
+    """Meaning block: Nepali, then nuance, then example (context is 'nuance — example')."""
+    nuance, _, ex = it["ctx"].partition(" — ")
+    txt = f"{it['gloss']}  \n{nuance}"
+    return txt + (f"  \n_e.g. {ex}_" if ex else "")
 
 
 PAGES, LINES = load()
@@ -74,14 +83,16 @@ if section == "Learning":
         st.markdown(f"### 🟢 S — {p['title']}")
     else:
         st.markdown(f"### 🔴 A — {p['title']}")
+    if p["note"]:
+        st.info(p["note"], icon="📝")
     for it in p["lines"]:
         with st.container(border=True):
             st.markdown(f"**{' / '.join(it['words'])}**")
             if hide:
                 with st.expander("Show meaning"):
-                    st.markdown(f"{it['gloss']}  \n_{it['ctx']}_")
+                    st.markdown(detail(it))
             else:
-                st.markdown(f"{it['gloss']}  \n_{it['ctx']}_")
+                st.markdown(detail(it))
 
     if p["partner"] is not None:
         opp = PAGES[p["partner"]]
@@ -157,7 +168,7 @@ if section == "Quiz":
             l = it["line"]
             ok = ss.get(f"m{ss.qn}_{i}") == l["gloss"]
             same = " / ".join(w for w in l["words"] if w != it["word"])
-            msg = f"{'✅' if ok else '❌'} **{it['word']}** — {l['gloss']}  \n_{l['ctx']}_"
+            msg = f"{'✅' if ok else '❌'} **{it['word']}** — {detail(l)}"
             if same:
                 msg += f"  \nSame meaning: {same}"
             (st.success if ok else st.error)(msg)
