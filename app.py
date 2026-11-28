@@ -14,8 +14,13 @@ N_MATCH = 5
 st.set_page_config(page_title="GRE Mountains", page_icon="⛰️", layout="centered")
 
 
+def data_signature():
+    """Changes whenever a group file changes, so the cache below reloads after a push."""
+    return tuple((f.name, f.stat().st_size, f.stat().st_mtime_ns) for f in sorted((ROOT / "groups").glob("g*.md")))
+
+
 @st.cache_data
-def load():
+def load(sig):  # sig (no underscore!) is part of the cache key
     pages, lines = [], []
     for f in sorted((ROOT / "groups").glob("g*.md")):
         mid = mname = ""
@@ -46,7 +51,7 @@ def detail(it):
     return txt + (f"  \n_e.g. {ex}_" if ex else "")
 
 
-PAGES, LINES = load()
+PAGES, LINES = load(data_signature())
 MOUNTAINS = list(dict.fromkeys((p["mid"], p["mountain"]) for p in PAGES))
 LABELS = [f"{m} {n}" for m, n in MOUNTAINS]
 FIRST = {m: next(i for i, p in enumerate(PAGES) if p["mid"] == m) for m, _ in MOUNTAINS}
